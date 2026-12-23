@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>High Beam</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:40rem;margin:3rem auto;padding:0 1rem;color:#222}</style>
+</head>
+<body>
+<h1>High Beam</h1>
+<p>High Beam is a private, single-user tool. It reads newsletters from one label of its owner's own Gmail account and turns them into a personal news page on the owner's computer.</p>
+<h2>What it does</h2>
+<ul>
+<li>Signs in with Google OAuth and asks for one permission: read-only access to Gmail (<code>gmail.readonly</code>).</li>
+<li>Reads only the messages under one label in the owner's account.</li>
+<li>Keeps headlines, links and a short summary written by a model that runs on the owner's computer.</li>
+<li>Never sends, deletes, labels or marks mail as read.</li>
+</ul>
+<h2>Who can use it</h2>
+<p>Only its owner. It is not offered to other people and has no sign-up.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</body>
+</html>
+roieab@Mac-Studio high-beam % ls            
+index.html	privacy.html
+roieab@Mac-Studio high-beam % cat privacy.html 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>High Beam privacy policy</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:40rem;margin:3rem auto;padding:0 1rem;color:#222}</style>
+</head>
+<body>
+<h1>High Beam privacy policy</h1>
+<p>Effective 23 December 2026.</p>
+<h2>Data accessed</h2>
+<p>High Beam uses Google OAuth with the read-only scope <code>https://www.googleapis.com/auth/gmail.readonly</code>. It reads messages under one label in its owner's Gmail account. It does not read any other Google data.</p>
+<h2>How the data is used</h2>
+<p>Headlines, links and a short summary of each message are kept to build a personal news page for the owner. The summary is written by a model that runs on the owner's own computer. Message bodies are not stored.</p>
+<h2>Storage and sharing</h2>
+<p>All data stays on computers the owner controls. It is not sold, shared, sent to third parties or used for advertising. The OAuth token is kept in a file only the owner's account can read.</p>
+<h2>Google API Services User Data Policy</h2>
+<p>High Beam's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Revoking access</h2>
+<p>Access can be removed at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Stored headlines and summaries can be deleted by the owner at any time.</p>
+<h2>Contact</h2>
+<p>Questions: open an issue in this site's GitHub repository.</p>
+<p><a href="index.html">Home</a></p>
+</body>
+</html>
